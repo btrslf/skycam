@@ -1,0 +1,12 @@
+services:
+  skycam-bridge:
+    build: .
+    container_name: skycam-bridge
+    restart: unless-stopped
+    network_mode: host
+    environment:
+      SKYCAM_SERVER: "https://skycam.live"
+      SKYCAM_CAM_ID: "your-camera-id"
+      SKYCAM_TOKEN: "skc_paste_your_token_here"
+      # Any URL supported by go2rtc (RTSP, RTSPS, ONVIF, Reolink, Tapo, HomeKit, Ring, Nest, USB, HLS):
+      CAMERA_URL: "rtsp://admin:password@192.168.1.50:554/h264Preview_01_main"

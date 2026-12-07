@@ -53,4 +53,4 @@ curl -fsS -T /path/to/latest.jpg \
 ```
 
 ## License
-MIT — © 2026 [Betterself.ai](https://betterself.ai)
+MIT. © 2026 [Betterself.ai](https://betterself.ai)
